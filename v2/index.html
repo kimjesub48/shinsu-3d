@@ -20,13 +20,13 @@ progress { width: 220px; accent-color: #46d9c4; margin: auto; }
 // 이 기능(JSPI)이 켜지면 터치할 때 SuspendError 가 난다. 없애면 유니티가 스스로 옛 방식으로 돈다
 delete WebAssembly.promising; delete WebAssembly.Suspending;
 </script>
-<script src="Build/web_night.loader.js?v=1228b"></script>
+<script src="Build/web_night.loader.js?v=1228c"></script>
 <script>
 const load = document.getElementById('load'), say = document.getElementById('say');
 const fail = m => { load.style.display = 'grid'; say.textContent = '게임을 열지 못했어요: ' + m; };
 document.addEventListener('contextmenu', e => e.preventDefault());
 createUnityInstance(document.getElementById('unity-canvas'), {
-  dataUrl: 'Build/web_night.data.unityweb?v=1228b', frameworkUrl: 'Build/web_night.framework.js.unityweb?v=1228b', codeUrl: 'Build/web_night.wasm.unityweb?v=1228b',
+  dataUrl: 'Build/web_night.data.unityweb?v=1228c', frameworkUrl: 'Build/web_night.framework.js.unityweb?v=1228c', codeUrl: 'Build/web_night.wasm.unityweb?v=1228c',
   companyName: 'SinsuGame', productName: '신수', productVersion: '0.1.0',
   devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),   // 촘촘한 휴대폰 화면에서 너무 무거워지지 않게
   showBanner: (m, t) => { if (t === 'error') fail(m); }
